@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-kinase-scoring-pipeline
+# File        : src/string_network_builder.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 STRING Network + Community Detection
 =====================================
