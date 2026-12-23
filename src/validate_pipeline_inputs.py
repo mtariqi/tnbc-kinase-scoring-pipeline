@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tnbc-kinase-scoring-pipeline
+# File        : src/validate_pipeline_inputs.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Pipeline Input Validator
 ========================
